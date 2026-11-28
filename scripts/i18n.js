@@ -37,7 +37,7 @@ const PT = {
     "cv.lead": "Formação, projetos e habilidades em um único documento.",
     "cv.format": "Formato",
     "cv.updated": "Atualizado",
-    "cv.date": "Outubro de 2026",
+    "cv.date": "Novembro de 2026",
     "cv.file": "Arquivo",
     "cv.download": "Baixar CV",
     "cv.view": "Ver currículo",
